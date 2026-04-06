@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="QuoteToProposal.Api/QuoteToProposal.Api.csproj" />
+  <Project Path="QuoteToProposal.Core/QuoteToProposal.Core.csproj" />
+</Solution>
