@@ -1,6 +1,6 @@
 # QuoteToProposalWorkflow
 
-Workflow-driven Quote to Proposal backend using C# on .NET 10.
+Workflow-driven Quote to Proposal backend using Microsoft Agent Framework.
 
 This solution provides an MVP service that:
 - Accepts initial leads/quote requests.
@@ -318,7 +318,3 @@ If the same non-empty `idempotencyKey` is submitted multiple times, the service 
 - If `dotnet sln` commands fail, confirm solution filename is `QuoteToProposalWorkflow.slnx`.
 - If SSE appears stuck, verify you are connected to the correct `runId` and that pending approvals are being submitted.
 - If run creation always returns duplicate, change `idempotencyKey`.
-
-## License
-
-No license file is currently included. Add one before external distribution.
